@@ -1,0 +1,314 @@
+# 每项依次记录简体中文锚点、英文锚点及可选的子主题。空值表示该版本没有独立主题。
+legal:
+  - [_2, trademarks]
+  - [_3, legal-notices]
+interacting:
+  - [_2, introduction]
+  - [abaquscae_2, the-basics-of-interacting-with-abaquscae,
+     [[abaquscae_3, starting-and-exiting-abaquscae],
+      [abaquscae_8, the-abaquscae-main-window],
+      [_36, what-is-a-module],
+      [_38, what-is-a-toolset],
+      [abaquscae_9, using-the-mouse-with-abaquscae],
+      [_39, getting-help]]]
+  - [cae-windows-dialogs-toolboxes, cae-windows-dialogs-toolboxes,
+     [[_56, using-the-prompt-area-during-procedures],
+      [_64, interacting-with-dialog-boxes],
+      [_121, understanding-and-using-toolboxes-and-toolbars],
+      [_127, managing-objects],
+      [_178, working-with-the-model-tree-and-the-results-tree],
+      [abaquscae-gui, understanding-abaquscae-gui-settings]]]
+  - [_187, managing-viewports-on-the-canvas,
+     [[_189, understanding-viewports],
+      [_197, manipulating-viewports-and-viewport-annotations],
+      [_204, displaying-the-drawing-area-in-full-screen-mode],
+      [_206, working-with-viewports],
+      [_228, working-with-viewport-arrow-and-text-annotations],
+      [_277, linking-viewports-for-view-manipulation],
+      [_283, working-with-background-images-and-movies-in-viewports]]]
+  - [cae-view-and-perspective, cae-view-and-perspective,
+     [[_296, understanding-camera-modes-and-view-options],
+      [_306, understanding-the-view-manipulation-tools],
+      [3d, the-3d-compass],
+      [_353, customizing-the-view-triad],
+      [_355, controlling-perspective],
+      [_357, using-the-view-manipulation-tools],
+      [abaquscae-3dconnexion, using-the-3dconnexion-motion-controllers-with-abaquscae]]]
+  - [_387, selecting-objects-within-the-viewport]
+  - [_464, configuring-graphics-display-options]
+  - [_482, printing-viewports]
+model-databases-files:
+  - [abaquscae_1, understanding-and-working-with-abaquscae-models-model-databases-and-files,
+     [[abaquscae_2, what-is-an-abaquscae-model-database],
+      [abaquscae_3, what-is-an-abaquscae-model],
+      [_7, accessing-an-output-database-on-a-remote-computer],
+      [_9, understanding-the-files-generated-by-creating-and-analyzing-a-model],
+      [_17, using-the-file-menu],
+      [_19, managing-model-and-output-databases],
+      [_51, managing-models],
+      [_61, managing-session-objects-and-session-options],
+      [_77, managing-macros]]]
+  - [abaquscae-abaquscae, importing-files-into-and-exporting-files-from-abaquscae,
+     [[_101, controlling-the-import-process],
+      [iges, understanding-the-contents-of-an-iges-file],
+      [_109, what-can-you-import-from-a-model],
+      [iges_5, a-logical-approach-to-successful-import-of-iges-files],
+      [_123, importing-sketches-and-parts],
+      [_157, importing-a-model],
+      [_159, exporting-geometry-model-and-mesh-data]]]
+part-module:
+  - [_4, understanding-the-role-of-the-part-module]
+  - [_5, entering-and-exiting-the-part-module]
+  - [_6, what-is-feature-based-modeling]
+  - [abaquscae, how-is-a-part-defined-in-abaquscae]
+  - [_34, copying-a-part]
+  - [_39, what-are-orphan-nodes-and-elements]
+  - [_40, modeling-rigid-bodies-and-display-bodies]
+  - [_53, the-reference-point-and-point-parts]
+  - [_57, what-types-of-features-can-you-create]
+  - [_71, using-feature-based-modeling-effectively]
+  - [_79, capturing-your-design-and-analysis-intent]
+  - [_81, what-is-part-and-assembly-locking]
+  - [_86, what-are-extruding-revolving-and-sweeping]
+  - [_107, what-is-lofting]
+  - [part-modulesketcher, using-the-sketcher-in-conjunction-with-the-part-module]
+  - [_120, understanding-toolsets-in-the-part-module]
+  - [_144, using-the-part-module-toolbox]
+  - [_145, managing-parts]
+  - [_154, using-the-create-part-dialog-box]
+  - [_178, adding-a-feature-to-a-part]
+  - [_179, adding-a-solid-feature]
+  - [_188, adding-a-shell-feature]
+  - [_199, adding-a-wire-feature]
+  - [_208, adding-a-cut-feature]
+  - [_224, using-the-edit-feature-dialog-box]
+  - [_237, using-the-edit-loft-dialog-box]
+  - [_242, blending-edges]
+  - [_248, mirroring-a-part]
+property-module:
+  - [property_2, entering-and-exiting-the-property-module]
+  - [_3, understanding-properties]
+  - [_18, which-properties-can-i-assign-to-a-part]
+  - [null, understanding-the-property-module-editors]
+  - [_42, using-material-libraries]
+  - [property_3, using-the-property-module-toolbox]
+  - [_49, creating-and-editing-materials]
+  - [null, defining-general-material-data]
+  - [_83, defining-mechanical-material-models,
+     [[_86, creating-a-linear-elastic-material-model],
+      [_103, creating-an-isotropic-hyperelastic-material-model],
+      [_128, creating-an-anisotropic-hyperelastic-material-model],
+      [_130, creating-a-hyperfoam-material-model],
+      [_145, creating-a-low-density-foam-material-model],
+      [_156, creating-a-hypoelastic-material-model],
+      [_159, creating-a-porous-elastic-material-model],
+      [_164, creating-a-viscoelastic-material-model],
+      [_184, defining-plasticity,
+       [[_186, defining-classical-metal-plasticity],
+        [_192, defining-cap-plasticity],
+        [_197, defining-cast-iron-plasticity],
+        [_198, defining-clay-plasticity],
+        [_219, defining-concrete-damaged-plasticity],
+        [_246, defining-crushable-foam-plasticity],
+        [drucker-prager-defining-drucker-prager-plasticity, defining-drucker-prager-plasticity],
+        [mohr-coulomb, defining-mohr-coulomb-plasticity],
+        [defining-porous-metal-plasticity, defining-porous-metal-plasticity]]],
+      [_255, defining-damage],
+      [_314, defining-deformation-plasticity]]]
+  - [_383, defining-thermal-material-models]
+  - [_404, defining-electrical-and-magnetic-material-models]
+  - [_415, defining-other-types-of-material-models]
+  - [_469, creating-and-editing-sections]
+  - [_533, creating-and-editing-composite-layups]
+  - [_572, assigning-sections-orientations-normals-and-tangents-to-a-part]
+  - [null, using-discrete-orientations-for-material-orientations-and-composite-layup-orientations]
+  - [_603, creating-material-calibrations]
+  - [property-special, using-the-special-menu-in-the-property-module]
+  - [_622, using-the-query-toolset-to-obtain-assignment-information]
+assembly-module:
+  - [assembly_2, understanding-the-role-of-the-assembly-module]
+  - [assembly_3, entering-and-exiting-the-assembly-module]
+  - [_2, working-with-part-instances]
+  - [_15, working-with-model-instances]
+  - [_18, creating-the-assembly]
+  - [_30, creating-patterns-of-instances]
+  - [_33, performing-boolean-operations-on-part-instances]
+  - [_47, understanding-toolsets-in-the-assembly-module]
+  - [_69, using-the-assembly-module-toolbox]
+  - [_70, creating-and-manipulating-part-and-model-instances]
+  - [_96, applying-constraints-to-part-and-model-instances]
+  - [_112, using-the-query-toolset-to-query-the-assembly]
+step-module:
+  - [step_1, understanding-the-role-of-the-step-module]
+  - [step_2, entering-and-exiting-the-step-module]
+  - [_5, understanding-steps]
+  - [_18, understanding-output-requests]
+  - [_30, creating-and-modifying-output-requests]
+  - [_33, understanding-integrated-restart-diagnostic-and-monitor-output]
+  - [ale, understanding-ale-adaptive-meshing]
+  - [step_3, using-the-step-module-toolbox]
+  - [_78, configuring-analysis-procedure-settings,
+     [[_80, configuring-general-analysis-procedures], [_138, configuring-linear-perturbation-analysis-procedures]]]
+interaction-module:
+  - [_4, understanding-the-role-of-the-interaction-module]
+  - [_6, entering-and-exiting-the-interaction-module]
+  - [_8, understanding-interactions]
+  - [_21, understanding-interaction-properties]
+  - [understanding-constraints, understanding-constraints]
+  - [understanding-contact-and-constraint-detection, understanding-contact-and-constraint-detection]
+  - [_50, understanding-connectors]
+  - [null, understanding-connector-sections-and-functions]
+  - [null, understanding-interaction-module-managers-and-editors]
+  - [null, understanding-symbols-that-represent-interactions-constraints-and-connectors]
+  - [_84, using-the-interaction-module-toolbox]
+  - [_85, using-the-interaction-module]
+  - [_121, using-the-interaction-editors]
+  - [_247, using-the-interaction-property-editors]
+  - [_295, using-the-constraint-editors]
+  - [_317, using-contact-and-constraint-detection]
+  - [_357, using-the-connector-section-editors]
+  - [_403, using-the-query-toolset-to-obtain-connector-assignment-information]
+load-module:
+  - [_4, understanding-the-role-of-the-load-module]
+  - [_6, entering-and-exiting-the-load-module]
+  - [_7, managing-prescribed-conditions]
+  - [_10, creating-and-modifying-prescribed-conditions]
+  - [null, understanding-symbols-that-represent-prescribed-conditions]
+  - [abaqus, transferring-results-between-abaqus-analyses]
+  - [null, using-the-load-module-toolbox]
+  - [null, using-the-load-module]
+  - [_41, using-the-load-editors]
+  - [_115, using-the-boundary-condition-editors]
+  - [_176, using-the-predefined-field-editors]
+mesh-module:
+  - [_4, understanding-the-role-of-the-mesh-module]
+  - [_5, entering-and-exiting-the-mesh-module]
+  - [_7, mesh-module-basics]
+  - [null, understanding-seeding]
+  - [abaqus, assigning-abaqus-element-types]
+  - [_62, verifying-and-improving-meshes]
+  - [_75, understanding-mesh-generation]
+  - [null, structured-meshing-and-mapped-meshing]
+  - [null, swept-meshing_1]
+  - [_111, free-meshing_1]
+  - [null, bottom-up-meshing_1]
+  - ['-', mesh-geometry-association]
+  - [_162, understanding-adaptive-remeshing]
+  - [_169, advanced-meshing-techniques]
+  - [_177, using-the-mesh-module-toolbox]
+  - [_178, seeding-a-model]
+  - [_205, creating-and-deleting-meshes]
+  - [_212, controlling-mesh-characteristics]
+  - [_238, obtaining-mesh-information-and-statistics]
+  - [null, creating-a-mesh-part]
+  - [null, controlling-adaptive-remeshing]
+optimization-job-sketch:
+  - [_2, understanding-the-role-of-the-optimization-module,
+     [[_9, entering-and-exiting-the-optimization-module],
+      [_10, understanding-optimization],
+      [_19, using-the-optimization-module-toolbox],
+      [_20, viewing-and-troubleshooting-an-optimization],
+      [_26, creating-and-configuring-an-optimization-task],
+      [_88, configuring-design-responses],
+      [_107, creating-objective-functions],
+      [_108, creating-constraints],
+      [_110, configuring-geometric-restrictions]]]
+  - [_202, understanding-the-role-of-the-job-module,
+     [[_203, understanding-analysis-jobs],
+      [_221, monitoring-the-progress-of-an-analysis-job],
+      [_289, creating-editing-and-manipulating-jobs],
+      [_308, using-the-job-editor],
+      [_374, creating-editing-and-manipulating-optimization-processes]]]
+  - [sketch_1, understanding-the-role-of-the-sketch-module,
+     [[sketch_3, using-the-sketch-module], [_427, controlling-sketch-geometry], [_501, sketching-simple-objects]]]
+modeling-techniques:
+  - [_4, adhesive-joints-and-bonded-interfaces]
+  - [_39, connectors]
+  - [null, co-simulation]
+  - [_61, display-bodies]
+  - [_80, fasteners]
+  - [_123, fracture-mechanics]
+  - [inertia, inertia]
+  - [_198, load-cases]
+  - [null, skin-and-stringer-reinforcements]
+  - [_267, springs-and-dashpots]
+  - [null, submodeling]
+  - [_295, substructures]
+viewing-results:
+  - [_4, visualization-module-basics]
+  - [_37, viewing-diagnostic-output]
+  - [_75, selecting-the-results-step-and-frame]
+  - [_89, selecting-the-field-output-to-display]
+  - [_169, understanding-undeformed-shape-plotting]
+  - [_179, understanding-contour-plotting]
+  - [_226, producing-a-results-symbol-plot]
+  - [_239, plotting-material-orientations]
+  - [x-y, understanding-xy-plotting,
+     [[xy_2, specifying-and-saving-xy-data-objects],
+      [xy_7, operating-on-saved-xy-data-objects],
+      [xy_36, customizing-xy-plot-axes],
+      [x-y_18, customizing-xy-curve-appearance],
+      [xy_44, customizing-xy-plot-appearance]]]
+  - [_383, viewing-results-along-a-path]
+  - [_416, understanding-animation]
+  - [_458, querying-the-model-in-the-visualization-module]
+  - [_466, probing-the-model]
+  - [_486, understanding-stress-linearization]
+  - [_500, understanding-ply-stack-plots]
+  - [_508, producing-a-tabular-report]
+  - [_558, customizing-render-style-translucency-and-fill-color]
+  - [_656, customizing-viewport-annotations]
+toolsets:
+  - [the-amplitude-toolset, the-amplitude-toolset]
+  - [_21, using-the-analytical-field-toolset]
+  - [_62, understanding-attachment-points-and-lines]
+  - [cad, the-cad-connection-toolset]
+  - [the-customize-toolset, the-customize-toolset]
+  - [_118, using-the-datum-toolset]
+  - [_222, the-discrete-field-toolset]
+  - [_233, what-can-i-do-with-the-edit-mesh-toolset]
+  - [_376, using-the-feature-manipulation-toolset]
+  - [_413, filtering-field-and-history-data]
+  - [the-free-body-toolset, the-free-body-toolset]
+  - [_431, the-options-toolset]
+  - [_437, the-geometry-edit-toolset]
+  - [_529, the-partition-toolset]
+  - [_603, the-query-toolset]
+  - [_688, what-is-a-reference-point]
+  - [set-surface, understanding-the-role-of-the-set-and-surface-toolsets]
+  - [_733, the-stream-toolset]
+  - [_745, the-virtual-topology-toolset]
+customizing-model-display:
+  - [_2, choosing-a-render-style]
+  - [_4, controlling-edge-visibility]
+  - [_6, controlling-curve-refinement]
+  - [_8, defining-mesh-feature-edges]
+  - [_10, controlling-translucency-for-substructure-parts]
+  - [_12, controlling-beam-profile-display]
+  - [_14, controlling-shell-thickness-display]
+  - [_16, controlling-datum-display]
+  - [_18, controlling-the-display-of-individual-coordinate-systems]
+  - [_22, controlling-reference-point-display]
+  - [_26, controlling-model-lighting]
+  - [controlling-instance-visibility, controlling-instance-visibility]
+  - [controlling-the-display-of-attributes, controlling-the-display-of-attributes]
+  - [_33, understanding-color-coding]
+  - [_76, using-display-groups-to-display-subsets-of-your-model]
+  - [_113, understanding-how-to-overlay-plots]
+  - [_127, understanding-view-cuts]
+  - [_160, using-plug-ins]
+plugins:
+  - [_2, what-is-a-plug-in]
+  - [_3, where-can-i-get-plug-ins]
+  - [_4, how-can-i-get-information-about-a-plug-in]
+  - [_5, what-can-i-do-with-a-gui-plug-in]
+  - [abaquscae, how-do-i-make-a-plug-in-available-from-abaquscae]
+  - [_12, how-are-kernel-plug-ins-executed]
+  - [gui_1, how-are-gui-plug-ins-executed]
+  - [_14, hiding-a-plug-ins-source-code]
+appendix:
+  - [abaqus, abaqus-keyword-browser-table]
+  - [_2, keyword-support-from-the-input-file-reader]
+  - [_3, special-element-types]
+  - [_4, special-graphical-symbols]
+  - [_10, element-and-output-variable-support]

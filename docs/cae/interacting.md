@@ -14,14 +14,14 @@ Abaqus/Viewer 提供了 Abaqus 有限元模型和结果的图形化显示。Abaq
 
 ## 本节内容：
 
-- [简介](##简介)
-- [与 Abaqus/CAE 交互的基础知识](##使用本指南)
-- 理解 Abaqus/CAE 的窗口、对话框和工具箱
-- 管理画布上的视口
-- 操作视图和控制透视
-- 在视口内选择对象
-- 配置图形显示选项
-- [打印视口](##打印视口)
+- [简介](#_2)
+- [与 Abaqus/CAE 交互的基础知识](#abaquscae_2)
+- [理解 Abaqus/CAE 的窗口、对话框和工具箱](#cae-windows-dialogs-toolboxes)
+- [管理画布上的视口](#_187)
+- [操作视图和控制透视](#cae-view-and-perspective)
+- [在视口内选择对象](#_387)
+- [配置图形显示选项](#_464)
+- [打印视口](#_482)
 
 
 ## 简介
@@ -579,31 +579,30 @@ Abaqus/CAE 被划分为称为模块的功能单元。每个模块只包含与建
 
 Abaqus/CAE 中提供以下工具集：
 
-• Amplitude 工具集 允许您定义载荷、位移和其他指定变量的任意时间或频率变化。有关更多信息，请参见 Amplitude 工具集。  
-Analytical Field 工具集 允许您创建分析场，可用于为选定交互和指定条件定义空间变化参数。有关更多信息，请参见 Analytical Field 工具集。  
-Attachment 工具集 允许您创建附着点和线，可用于定义基于点和离散的紧固件、连接器的连接点，以及用于耦合定义、点质量、载荷或边界条件的区域。有关更多信息，请参见 Attachment 工具集。  
-• CAD Connection 工具集 允许您创建连接，用于从 CATIA 和第三方 CAD 系统将部件关联导入 Abaqus/CAE。有关更多信息，请参见 CAD Connection 工具集。  
-• Color Code 工具集 允许您自定义单个单元的边和填充颜色。有关更多信息，请参见为几何体和网格单元着色。  
-• Coordinate System 工具集 允许您创建用于后处理的局部坐标系。有关更多信息，请参见在后处理期间创建坐标系。  
-• Customize 工具集 允许您控制 Abaqus/CAE 工具栏的外观，创建自定义工具栏，并为许多 Abaqus/CAE 功能指定键盘快捷键。有关更多信息，请参见 Customize 工具集。  
-• Datum 工具集 允许您创建基准点、轴、平面和坐标系，用于各种建模任务。有关更多信息，请参见 Datum 工具集。  
-• Discrete Field 工具集 允许您创建空间变化场，其中值与节点或单元关联。有关更多信息，请参见 Discrete Field 工具集。  
-• Display Group 工具集 允许您有选择地绘制一个或多个模型或输出数据库项目。有关更多信息，请参见使用显示组显示模型的子集。  
-• Edit Mesh 工具集 允许您修改网格以提高网格质量。有关更多信息，请参见 Edit Mesh 工具集。  
-• Feature Manipulation 工具集 允许您修改和管理模型中的现有特征。有关更多信息，请参见 Feature Manipulation 工具集。  
-• Field Output 工具集 允许您对输出数据库中可用的场输出执行操作。有关更多信息，请参见创建和保存新的场输出。
-• **Filter 工具集**允许您在分析模型时移除多余的输出数据（即噪声），同时不会降低所需数据范围的分辨率。更多信息，请参见 Filter 工具集。
-• **Free Body 工具集**允许您在 Abaqus/CAE 的可视化（Visualization）模块中创建和自定义自由体切割。更多信息，请参见 Free Body 工具集。
-• **Geometry Edit 工具集**允许您修复无效和不精确的导入部件。更多信息，请参见 Geometry Edit 工具集。
-• **Partition 工具集**允许您将部件或装配件分割成多个区域。更多信息，请参见 Partition 工具集。
-
-**Path 工具集**允许您指定穿过模型的一条路径，沿着该路径您可以获取和查看 X–Y 数据。更多信息，请参见沿路径查看结果。
-• **Query 工具集**允许您获取关于模型的一般信息，并探测模型和 X–Y 图以获取输出数据。更多信息，请参见 Query 工具集。
-• **Reference Point 工具集**允许您创建与部件或装配件关联的参考点。更多信息，请参见 Reference Point 工具集。
-• **Set 工具集**和 **Surface 工具集**允许您根据模型的区域定义集合和面。更多信息，请参见 Set 和 Surface 工具集。
-• **Stream 工具集**允许您显示流线以调查流体流动分析中的速度或涡度。更多信息，请参见 Stream 工具集。
-• **Virtual Topology 工具集**允许您在为部件或部件实例划分网格时忽略细节，例如非常小的面和边。更多信息，请参见 Virtual Topology 工具集。
-• **XY Data 工具集**允许您创建和操作 X–Y 数据对象。更多信息，请参见 X–Y 绘图。
+- **Amplitude 工具集**：定义载荷、位移和其他指定变量的任意时间或频率变化。参见 [Amplitude 工具集](toolsets.md#the-amplitude-toolset)。
+- **Analytical Field 工具集**：创建分析场，为选定的相互作用和预定义条件定义随空间变化的参数。参见 [Analytical Field 工具集](toolsets.md#_21)。
+- **Attachment 工具集**：创建附着点和附着线，可用于定义基于点的紧固件、离散紧固件和连接器的连接点，也可用于定义耦合、点质量、载荷或边界条件所用的区域。参见 [附着点和附着线](toolsets.md#_62)。
+- **CAD Connection 工具集**：建立连接，以便从 CATIA 和第三方 CAD 系统将部件关联导入 Abaqus/CAE。参见 [CAD Connection 工具集](toolsets.md#cad)。
+- **Color Code 工具集**：自定义单个单元的边线颜色和填充颜色。参见 [颜色编码](customizing-model-display.md#_33)。
+- **Coordinate System 工具集**：创建用于后处理的局部坐标系。参见 [后处理期间创建坐标系](viewing-results.md#_156)。
+- **Customize 工具集**：控制工具栏外观、创建自定义工具栏，并为 Abaqus/CAE 功能指定键盘快捷键。参见 [Customize 工具集](toolsets.md#the-customize-toolset)。
+- **Datum 工具集**：创建基准点、基准轴、基准平面和基准坐标系，供建模时使用。参见 [Datum 工具集](toolsets.md#_118)。
+- **Discrete Field 工具集**：创建随空间变化的离散场，场值与节点或单元关联。参见 [Discrete Field 工具集](toolsets.md#_222)。
+- **Display Group 工具集**：选择要显示的模型对象或输出数据库对象。参见 [使用显示组显示模型的子集](customizing-model-display.md#_76)。
+- **Edit Mesh 工具集**：修改网格以改善网格质量。参见 [Edit Mesh 工具集](toolsets.md#_233)。
+- **Feature Manipulation 工具集**：修改和管理模型中的现有特征。参见 [Feature Manipulation 工具集](toolsets.md#_376)。
+- **Field Output 工具集**：处理输出数据库中的场输出。参见 [创建并保存新的场输出](viewing-results.md#_138)。
+- **Filter 工具集**：滤除不需要的输出数据，同时保留所需数据范围的分辨率。参见 [筛选场数据和历史数据](toolsets.md#_413)。
+- **Free Body 工具集**：在 Visualization 模块中创建和自定义自由体切割。参见 [Free Body 工具集](toolsets.md#the-free-body-toolset)。
+- **Geometry Edit 工具集**：修复无效或不精确的导入部件。参见 [Geometry Edit 工具集](toolsets.md#_437)。
+- **Partition 工具集**：将部件或装配件划分为多个区域。参见 [Partition 工具集](toolsets.md#_529)。
+- **Path 工具集**：指定穿过模型的路径，沿路径提取和查看 X–Y 数据。参见 [沿路径查看结果](viewing-results.md#_383)。
+- **Query 工具集**：查询模型信息，也可以探测模型和 X–Y 图以获取输出数据。参见 [Query 工具集](toolsets.md#_603)。
+- **Reference Point 工具集**：创建与部件或装配件关联的参考点。参见 [参考点](toolsets.md#_688)。
+- **Set 工具集和 Surface 工具集**：根据模型区域定义集合和面。参见 [Set 和 Surface 工具集](toolsets.md#set-surface)。
+- **Stream 工具集**：显示流线，以便检查流体流动分析中的速度或涡度。参见 [Stream 工具集](toolsets.md#_733)。
+- **Virtual Topology 工具集**：在划分部件或部件实例的网格时，忽略过小的几何面和边等细节。参见 [Virtual Topology 工具集](toolsets.md#_745)。
+- **XY Data 工具集**：创建和操作 X–Y 数据对象。参见 [X–Y 绘图](viewing-results.md#x-y)。
 
 ## 在 Abaqus/CAE 中使用鼠标
 
@@ -763,6 +762,8 @@ Abaqus/CAE 还提供简短的“工具提示”（tooltips），描述工具箱�
 ## 关于许可
 
 选择“帮助”->“关于许可”可确定产品许可信息。Abaqus 会显示您的站点标识、许可服务器名称、您的许可以及您站点可用的许可总数。
+
+## 理解 Abaqus/CAE 的窗口、对话框和工具箱 { #cae-windows-dialogs-toolboxes }
 
 本章介绍了如何与整个 Abaqus/CAE 应用程序中出现的各种窗口、对话框和工具箱进行交互。
 
@@ -3473,6 +3474,8 @@ Abaqus/CAE 支持满足以下两个条件的背景电影：
 
 • 显示背景图像  
 • 显示和自定义背景影片
+
+## 操作视图和控制透视 { #cae-view-and-perspective }
 
 本章描述了视图选项、视图操作工具、3D 指南针和透视工具，所有这些都用于控制在视口中创建视图的相机。
 

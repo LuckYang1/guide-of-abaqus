@@ -47,6 +47,9 @@ theme:
     - navigation.footer
     - navigation.top
 
+hooks:
+  - scripts/cae_pages.py
+
 plugins:
   - search:
       separator: '[\s\-\.]+'
@@ -95,6 +98,8 @@ extra:
             感谢你的反馈！帮助我们通过使用我们的 <a href="..." target="_blank" rel="noopener">反馈表单</a> 改进这个页面。
 extra_css:
   - stylesheets/extra.css
+extra_javascript:
+  - javascripts/cae-navigation.js
 
 markdown_extensions:
   - abbr

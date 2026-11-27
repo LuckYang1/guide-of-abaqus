@@ -8,34 +8,34 @@ The tutorial in Using Additional Techniques to Create and Analyze a Model in Aba
 
 ## In this section:
 
-Understanding the role of the Part module  
-Entering and exiting the Part module  
-What is feature-based modeling?  
-How is a part defined in Abaqus/CAE?  
-Copying a part  
-What are orphan nodes and elements?  
-Modeling rigid bodies and display bodies  
-The reference point and point parts  
-What types of features can you create?  
-Using feature-based modeling effectively  
-Capturing your design and analysis intent  
-What is part and assembly locking?  
-What are extruding, revolving, and sweeping?  
-What is lofting?  
-Using the Sketcher in conjunction with the Part module  
-Understanding toolsets in the Part module  
-Using the Part module toolbox  
-Managing parts  
-Using the Create Part dialog box  
-Adding a feature to a part  
-Adding a solid feature  
-Adding a shell feature  
-Adding a wire feature  
-Adding a cut feature  
-Using the Edit Feature dialog box  
-Using the Edit Loft dialog box  
-Blending edges  
-Mirroring a part
+- [Understanding the role of the Part module](#understanding-the-role-of-the-part-module)
+- [Entering and exiting the Part module](#entering-and-exiting-the-part-module)
+- [What is feature-based modeling?](#what-is-feature-based-modeling)
+- [How is a part defined in Abaqus/CAE?](#how-is-a-part-defined-in-abaquscae)
+- [Copying a part](#copying-a-part)
+- [What are orphan nodes and elements?](#what-are-orphan-nodes-and-elements)
+- [Modeling rigid bodies and display bodies](#modeling-rigid-bodies-and-display-bodies)
+- [The reference point and point parts](#the-reference-point-and-point-parts)
+- [What types of features can you create?](#what-types-of-features-can-you-create)
+- [Using feature-based modeling effectively](#using-feature-based-modeling-effectively)
+- [Capturing your design and analysis intent](#capturing-your-design-and-analysis-intent)
+- [What is part and assembly locking?](#what-is-part-and-assembly-locking)
+- [What are extruding, revolving, and sweeping?](#what-are-extruding-revolving-and-sweeping)
+- [What is lofting?](#what-is-lofting)
+- [Using the Sketcher in conjunction with the Part module](#using-the-sketcher-in-conjunction-with-the-part-module)
+- [Understanding toolsets in the Part module](#understanding-toolsets-in-the-part-module)
+- [Using the Part module toolbox](#using-the-part-module-toolbox)
+- [Managing parts](#managing-parts)
+- [Using the Create Part dialog box](#using-the-create-part-dialog-box)
+- [Adding a feature to a part](#adding-a-feature-to-a-part)
+- [Adding a solid feature](#adding-a-solid-feature)
+- [Adding a shell feature](#adding-a-shell-feature)
+- [Adding a wire feature](#adding-a-wire-feature)
+- [Adding a cut feature](#adding-a-cut-feature)
+- [Using the Edit Feature dialog box](#using-the-edit-feature-dialog-box)
+- [Using the Edit Loft dialog box](#using-the-edit-loft-dialog-box)
+- [Blending edges](#blending-edges)
+- [Mirroring a part](#mirroring-a-part)
 
 ## Understanding the role of the Part module
 

@@ -657,31 +657,30 @@ In most cases the objects that you create with a toolset in one module are usefu
 
 The following toolsets are available in Abaqus/CAE:
 
-• The Amplitude toolset allows you to define arbitrary time or frequency variations of load, displacement, and other prescribed variables. For more information, see The Amplitude toolset.  
-The Analytical Field toolset allows you to create analytical fields that you can use to define spatially varying parameters for selected interactions and prescribed conditions. For more information, see The Analytical Field toolset.  
-The Attachment toolset allows you to create attachment points and lines that you can use to define point-based and discrete fasteners, connector points for a connector, and regions for a coupling definition, point mass, load, or boundary condition. For more information, see The Attachment toolset.  
-• The CAD Connection toolset allows you to create a connection that you can use for associative import of parts into Abaqus/CAE from CATIA and third-party CAD systems. For more information, see The CAD Connection toolset.  
-• The Color Code toolset allows you to customize the edge and fill color of individual elements. For more information, see Color coding geometry and mesh elements.  
-• The Coordinate System toolset allows you to create local coordinate systems for use in postprocessing. For more information, see Creating coordinate systems during postprocessing.  
-• The Customize toolset allows you to control the appearance of Abaqus/CAE toolbars, to create customized toolbars, and to specify keyboard shortcuts for many Abaqus/CAE features. For more information, see The Customize toolset.  
-• The Datum toolset allows you to create datum points, axes, planes, and coordinate systems for a variety of modeling tasks. For more information, see The Datum toolset.  
-• The Discrete Field toolset allows you to create a spatially varying field where values are associated with nodes or elements. For more information, see The Discrete Field toolset.  
-• The Display Group toolset allows you to selectively plot one or more model or output database items. For more information, see Using display groups to display subsets of your model.  
-• The Edit Mesh toolset allows you to modify a mesh to improve mesh quality. For more information, see The Edit Mesh toolset.  
-• The Feature Manipulation toolset allows you to modify and manage the existing features in your model. For more information, see The Feature Manipulation toolset.  
-• The Field Output toolset allows you to perform operations on the field output available in an output database. For more information, see Creating and saving new field output.  
-• The Filter toolset allows you to remove extraneous output data—noise—during the analysis of a model without a loss of resolution in the desired data range. For more information, see The Filter toolset.  
-• The Free Body toolset allows you to create and customize free body cuts in the Visualization module of Abaqus/CAE. For more information, see The Free Body toolset.  
-• The Geometry Edit toolset allows you to repair invalid and imprecise imported parts. For more information, see The Geometry Edit toolset.  
-• The Partition toolset allows you to divide a part or assembly into regions. For more information, see The Partition toolset.
-
-The Path toolset allows you to specify a path through your model along which you can obtain and view X–Y data. For more information, see Viewing results along a path.  
-• The Query toolset allows you to obtain general information about your model and to probe model and X–Y plots for output data. For more information, see The Query toolset.  
-• The Reference Point toolset allows you to create reference points associated with a part or assembly. For more information, see The Reference Point toolset.  
-• The Set toolset and the Surface toolset allow you to define sets and surfaces from regions of a model. For more information, see The Set and Surface toolsets.  
-• The Stream toolset allows you to display streamlines to investigate velocity or vorticity in a fluid flow analysis. For more information, see The Stream toolset.  
-• The Virtual Topology toolset allows you to ignore details, such as very small faces and edges, when you are meshing a part or a part instance. For more information, see The Virtual Topology toolset.  
-• The XY Data toolset allows you to create and operate on X–Y data objects. For more information, see X–Y plotting.
+- **Amplitude toolset:** Define arbitrary time or frequency variations of load, displacement, and other prescribed variables. See [The Amplitude toolset](toolsets.md#the-amplitude-toolset).
+- **Analytical Field toolset:** Create analytical fields to define spatially varying parameters for selected interactions and prescribed conditions. See [Using the Analytical Field toolset](toolsets.md#using-the-analytical-field-toolset).
+- **Attachment toolset:** Create attachment points and lines for point-based and discrete fasteners, connector points, or regions used by a coupling definition, point mass, load, or boundary condition. See [Understanding attachment points and lines](toolsets.md#understanding-attachment-points-and-lines).
+- **CAD Connection toolset:** Establish a connection for associative import of parts from CATIA and third-party CAD systems. See [The CAD Connection toolset](toolsets.md#the-cad-connection-toolset).
+- **Color Code toolset:** Customize the edge and fill colors of individual elements. See [Understanding color coding](customizing-model-display.md#understanding-color-coding).
+- **Coordinate System toolset:** Create local coordinate systems for postprocessing. See [Creating coordinate systems during postprocessing](viewing-results.md#creating-coordinate-systems-during-postprocessing).
+- **Customize toolset:** Control toolbar appearance, create custom toolbars, and assign keyboard shortcuts to Abaqus/CAE features. See [The Customize toolset](toolsets.md#the-customize-toolset).
+- **Datum toolset:** Create datum points, axes, planes, and coordinate systems for modeling. See [Using the Datum toolset](toolsets.md#using-the-datum-toolset).
+- **Discrete Field toolset:** Create a spatially varying field with values associated with nodes or elements. See [The Discrete Field toolset](toolsets.md#the-discrete-field-toolset).
+- **Display Group toolset:** Select which model or output database items to display. See [Using display groups to display subsets of your model](customizing-model-display.md#using-display-groups-to-display-subsets-of-your-model).
+- **Edit Mesh toolset:** Modify a mesh to improve its quality. See [What can I do with the Edit Mesh toolset?](toolsets.md#what-can-i-do-with-the-edit-mesh-toolset).
+- **Feature Manipulation toolset:** Modify and manage existing model features. See [Using the Feature Manipulation toolset](toolsets.md#using-the-feature-manipulation-toolset).
+- **Field Output toolset:** Work with field output in an output database. See [Creating and saving new field output](viewing-results.md#creating-and-saving-new-field-output).
+- **Filter toolset:** Remove unwanted output data while preserving resolution in the desired range. See [Filtering field and history data](toolsets.md#filtering-field-and-history-data).
+- **Free Body toolset:** Create and customize free body cuts in the Visualization module. See [The Free Body toolset](toolsets.md#the-free-body-toolset).
+- **Geometry Edit toolset:** Repair invalid or imprecise imported parts. See [The Geometry Edit toolset](toolsets.md#the-geometry-edit-toolset).
+- **Partition toolset:** Divide a part or assembly into regions. See [The Partition toolset](toolsets.md#the-partition-toolset).
+- **Path toolset:** Specify a path through the model and obtain and view X–Y data along it. See [Viewing results along a path](viewing-results.md#viewing-results-along-a-path).
+- **Query toolset:** Obtain model information and probe models and X–Y plots for output data. See [The Query toolset](toolsets.md#the-query-toolset).
+- **Reference Point toolset:** Create reference points associated with a part or assembly. See [What is a reference point?](toolsets.md#what-is-a-reference-point).
+- **Set toolset** and **Surface toolset:** Define sets and surfaces from model regions. See [Understanding the role of the Set and Surface toolsets](toolsets.md#understanding-the-role-of-the-set-and-surface-toolsets).
+- **Stream toolset:** Display streamlines to examine velocity or vorticity in a fluid flow analysis. See [The Stream toolset](toolsets.md#the-stream-toolset).
+- **Virtual Topology toolset:** Ignore small details, such as small faces and edges, when meshing a part or part instance. See [The Virtual Topology toolset](toolsets.md#the-virtual-topology-toolset).
+- **XY Data toolset:** Create and work with X–Y data objects. See [Understanding X–Y plotting](viewing-results.md#understanding-xy-plotting).
 
 ## Using the mouse with Abaqus/CAE
 
@@ -846,6 +845,8 @@ Select Help->About Abaqus to determine which release of Abaqus/CAE you are curre
 ## About Licensing
 
 Select Help->About Licensing to determine product license information. Abaqus displays your site identification and the name of your license server along with your license number and the total number of licenses available from your site.
+
+## Understanding Abaqus/CAE windows, dialog boxes, and toolboxes { #cae-windows-dialogs-toolboxes }
 
 This chapter explains how to interact with the various windows, dialog boxes, and toolboxes that appear throughout the Abaqus/CAE application.
 
@@ -3670,6 +3671,8 @@ This option enables you to reposition the background image at a location other t
 
 • Displaying a background image  
 • Displaying and customizing a background movie
+
+## Manipulating the view and controlling perspective { #cae-view-and-perspective }
 
 This chapter describes the view options, the view manipulation tools, the 3D compass, and the perspective tools, all of which control a camera that creates the view in a viewport.
 
